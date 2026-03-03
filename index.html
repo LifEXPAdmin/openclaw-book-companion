@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Anything with OpenClaw — Companion Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap">
+    <p class="eyebrow">Companion Website</p>
+    <h1>Build Anything with OpenClaw</h1>
+    <p class="lead">Templates, copy/paste prompts, setup guides, and feature updates that evolve faster than the book.</p>
+    <div class="notice">
+      <strong>Important:</strong> This site is updated continuously. Even if your book copy is older, always check here for the latest workflows, prompts, and feature docs.
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <section class="card">
+      <h2>Quick Start Paths</h2>
+      <ul>
+        <li><a href="guides/beginner-guide.html">Beginner Guide (full step-by-step)</a></li>
+        <li><a href="guides/advanced-guide.html">Advanced Guide (why + architecture)</a></li>
+        <li><a href="#memory">Memory System Templates</a></li>
+        <li><a href="#prompts">Copy/Paste Prompt Pack</a></li>
+        <li><a href="library.html">Searchable Prompt + Template Library (v2)</a></li>
+        <li><a href="chapters.html">Chapter Companion Pages (v2)</a></li>
+        <li><a href="templates-pack.md">Downloadable Template Pack (v2)</a></li>
+      </ul>
+    </section>
+
+    <section id="beginner" class="card">
+      <h2>Beginner Setup</h2>
+      <ol>
+        <li>Install OpenClaw and verify gateway.</li>
+        <li>Create core files: SOUL.md, USER.md, AGENTS.md, TOOLS.md.</li>
+        <li>Run one real task and save one artifact.</li>
+        <li>Write your first memory note.</li>
+      </ol>
+      <pre><code>openclaw --help
+openclaw gateway start
+openclaw gateway status</code></pre>
+      <button class="copy" data-copy="openclaw --help
+openclaw gateway start
+openclaw gateway status">Copy Commands</button>
+    </section>
+
+    <section id="advanced" class="card">
+      <h2>Advanced Operator Setup</h2>
+      <ul>
+        <li>Define delegation standards for sessions/sub-agents.</li>
+        <li>Create chapter/task templates for repeatable output.</li>
+        <li>Add observability: updates, checkpoints, recovery notes.</li>
+        <li>Build weekly memory distillation workflow.</li>
+      </ul>
+    </section>
+
+    <section id="memory" class="card">
+      <h2>Template: Daily Memory Entry</h2>
+      <pre><code># YYYY-MM-DD
+
+## Wins
+- 
+
+## Decisions
+- 
+
+## Open Loops
+- 
+
+## Lessons Learned
+- 
+
+## Next Actions
+- </code></pre>
+      <button class="copy" data-copy="# YYYY-MM-DD
+
+## Wins
+- 
+
+## Decisions
+- 
+
+## Open Loops
+- 
+
+## Lessons Learned
+- 
+
+## Next Actions
+- ">Copy Template</button>
+    </section>
+
+    <section id="prompts" class="card">
+      <h2>Copy/Paste Prompt Pack</h2>
+      <p>Use these as starting points and customize for your setup.</p>
+
+      <h3>Prompt: Build a New Workflow</h3>
+      <pre><code>I want to design a repeatable workflow in OpenClaw.
+Goal: [goal]
+Inputs: [files/tools]
+Constraints: [safety, time, scope]
+Output format: [checklist/template/report]
+Please produce:
+1) workflow steps,
+2) failure modes,
+3) troubleshooting,
+4) version 1 checklist.</code></pre>
+      <button class="copy" data-copy="I want to design a repeatable workflow in OpenClaw.
+Goal: [goal]
+Inputs: [files/tools]
+Constraints: [safety, time, scope]
+Output format: [checklist/template/report]
+Please produce:
+1) workflow steps,
+2) failure modes,
+3) troubleshooting,
+4) version 1 checklist.">Copy Prompt</button>
+
+      <h3>Prompt: Upgrade Existing Setup</h3>
+      <pre><code>Audit my current OpenClaw setup for performance and reliability.
+Review:
+- identity files
+- memory hygiene
+- tool usage patterns
+- delegation quality
+Then provide:
+1) top 5 risks,
+2) top 5 improvements,
+3) a 7-day upgrade plan.</code></pre>
+      <button class="copy" data-copy="Audit my current OpenClaw setup for performance and reliability.
+Review:
+- identity files
+- memory hygiene
+- tool usage patterns
+- delegation quality
+Then provide:
+1) top 5 risks,
+2) top 5 improvements,
+3) a 7-day upgrade plan.">Copy Prompt</button>
+    </section>
+
+    <section class="card">
+      <h2>What’s New Since the Book</h2>
+      <p>Use this section to publish newly discovered patterns, updated command behavior, and feature additions not covered in print.</p>
+      <ul>
+        <li><strong>v0.1:</strong> Companion site launched with templates and prompt pack.</li>
+        <li><strong>v0.2:</strong> Searchable prompt/template library, chapter companion index, and downloadable template pack.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Companion site for <em>Build Anything with OpenClaw</em>. Keep learning, keep shipping.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

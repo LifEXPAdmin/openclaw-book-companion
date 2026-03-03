@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt + Template Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="index.html">← Back to home</a></p>
+    <h1>Prompt + Template Library</h1>
+    <p class="lead">Search by keyword, level, or tag. Copy and customize for your setup.</p>
+
+    <input id="q" placeholder="Search prompts/templates..." style="width:100%;padding:10px;border-radius:8px;border:1px solid #2b3b5c;background:#0c1220;color:#e8eefb" />
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+      <button class="filter" data-level="all">All</button>
+      <button class="filter" data-level="beginner">Beginner</button>
+      <button class="filter" data-level="advanced">Advanced</button>
+    </div>
+
+    <h2 style="margin-top:20px">Prompts</h2>
+    <div id="prompt-list" class="grid"></div>
+
+    <h2 style="margin-top:20px">Templates</h2>
+    <div id="template-list" class="grid"></div>
+  </main>
+  <script src="library.js"></script>
+</body>
+</html>

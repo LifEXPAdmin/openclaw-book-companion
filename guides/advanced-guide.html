@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Guide — OpenClaw Companion</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="../index.html">← Back to home</a></p>
+    <h1>Advanced Guide (Architecture + Rationale)</h1>
+    <p class="lead">Less hand-holding, more systems thinking. This section focuses on design choices and why they matter.</p>
+
+    <section class="card">
+      <h2>1) System Architecture</h2>
+      <ul>
+        <li><strong>Instruction layer:</strong> explicit behavior contracts in SOUL/USER/AGENTS.</li>
+        <li><strong>State layer:</strong> memory files as persistent context.</li>
+        <li><strong>Execution layer:</strong> sessions and tools for controlled work.</li>
+        <li><strong>Governance layer:</strong> safety boundaries and review gates.</li>
+      </ul>
+      <p>Why: separating these concerns reduces drift and increases debuggability.</p>
+    </section>
+
+    <section class="card">
+      <h2>2) Delegation Strategy</h2>
+      <p>Use delegated sessions for long or parallelizable work. Always include objective, constraints, acceptance criteria, and merge-back checklist.</p>
+      <p>Why: delegation multiplies clarity. If spec quality drops, output quality collapses.</p>
+    </section>
+
+    <section class="card">
+      <h2>3) Memory Governance</h2>
+      <ul>
+        <li>Daily memory = raw operational log.</li>
+        <li>Long-term memory = distilled durable context.</li>
+        <li>Weekly distillation prevents bloat and stale context.</li>
+      </ul>
+      <p>Why: retrieval quality depends on memory hygiene, not memory volume.</p>
+    </section>
+
+    <section class="card">
+      <h2>4) Reliability and Recovery</h2>
+      <ol>
+        <li>Identify failure layer (instructions, tool, state, workflow).</li>
+        <li>Apply smallest reversible fix.</li>
+        <li>Re-test and document lesson.</li>
+      </ol>
+      <p>Why: small, testable fixes reduce blast radius.</p>
+    </section>
+
+    <section class="card">
+      <h2>5) Scaling Roadmap</h2>
+      <ol>
+        <li>Stabilize one workflow.</li>
+        <li>Template it.</li>
+        <li>Parallelize safely.</li>
+        <li>Add observability dashboards/checkpoints.</li>
+        <li>Continuously refine with postmortems.</li>
+      </ol>
+      <p>Why: reliable scale follows maturity, not ambition.</p>
+    </section>
+  </main>
+</body>
+</html>

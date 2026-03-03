@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beginner Guide — OpenClaw Companion</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="../index.html">← Back to home</a></p>
+    <h1>Beginner Guide (Step by Step)</h1>
+    <p class="lead">This guide assumes zero terminal experience. Follow each step in order.</p>
+
+    <section class="card">
+      <h2>Step 1 — Open Terminal</h2>
+      <h3>macOS</h3>
+      <ol>
+        <li>Press <strong>Command + Space</strong>.</li>
+        <li>Type <strong>Terminal</strong>.</li>
+        <li>Press <strong>Enter</strong>.</li>
+      </ol>
+      <h3>Windows</h3>
+      <ol>
+        <li>Press the <strong>Windows</strong> key.</li>
+        <li>Type <strong>PowerShell</strong> (or <strong>Windows Terminal</strong>).</li>
+        <li>Press <strong>Enter</strong>.</li>
+      </ol>
+      <h3>Linux (Ubuntu example)</h3>
+      <ol>
+        <li>Press <strong>Ctrl + Alt + T</strong>.</li>
+        <li>Or search for <strong>Terminal</strong> in applications.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Step 2 — Check OpenClaw is installed</h2>
+      <pre><code>openclaw --help</code></pre>
+      <p>If you see command help text, continue. If you get “command not found,” install OpenClaw first using official docs.</p>
+    </section>
+
+    <section class="card">
+      <h2>Step 3 — Start the OpenClaw Gateway</h2>
+      <pre><code>openclaw gateway start
+openclaw gateway status</code></pre>
+      <p>You want a healthy/running status.</p>
+    </section>
+
+    <section class="card">
+      <h2>Step 4 — Build your starter workspace files</h2>
+      <p>Create these files in your workspace:</p>
+      <ul>
+        <li>SOUL.md</li>
+        <li>USER.md</li>
+        <li>AGENTS.md</li>
+        <li>TOOLS.md</li>
+        <li>MEMORY.md</li>
+        <li>memory/YYYY-MM-DD.md</li>
+      </ul>
+      <p>These files are your assistant’s operating system: behavior, context, and memory.</p>
+    </section>
+
+    <section class="card">
+      <h2>Step 5 — Run your first real task</h2>
+      <ol>
+        <li>Pick one real goal (e.g., write a checklist, summarize an article, create a project plan).</li>
+        <li>Ask OpenClaw to complete it and save output to a file.</li>
+        <li>Review output and refine.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Step 6 — Log memory so continuity works</h2>
+      <p>Add a daily memory note with:</p>
+      <ul>
+        <li>Wins</li>
+        <li>Decisions</li>
+        <li>Open loops</li>
+        <li>Next actions</li>
+      </ul>
+      <p>Without this, your setup won’t stay reliable over time.</p>
+    </section>
+  </main>
+</body>
+</html>
